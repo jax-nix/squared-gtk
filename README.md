@@ -6,6 +6,7 @@ How to use:
   3. Reload your GTK apps and enjoy
 
 
+
 What's Changed:
 
 Buttons: When hovered, they have a squared overlay with no border. When clicked, they have a squared overlay with a border.
