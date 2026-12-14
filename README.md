@@ -1,5 +1,4 @@
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/86d1b7d1-fc20-4b95-87dc-6962af4af26e" /># squared-gtk
-Changes the rounded corners on libadwaita &amp; GTK4 apps to have stylized, squared corners with a nice border.
+Changes the rounded corners on libadwaita &amp; GTK4 apps to have stylized, squared corners.
 
 How to use:
   1. Download the 'gtk.css' file from the latest release
